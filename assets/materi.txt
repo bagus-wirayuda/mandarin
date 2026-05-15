@@ -1,0 +1,624 @@
+========================
+KATA GANTI ORANG
+========================
+
+1. 我 (wǒ) = saya
+2. 你 (nǐ) = kamu
+3. 他 (tā) = dia laki-laki
+4. 她 (tā) = dia perempuan
+5. 它 (tā) = itu/hewan
+6. 我们 (wǒmen) = kami/kita
+7. 你们 (nǐmen) = kalian
+8. 他们 (tāmen) = mereka laki-laki
+9. 她们 (tāmen) = mereka perempuan
+10. 大家 (dàjiā) = semua orang
+11. 自己 (zìjǐ) = diri sendiri
+12. 别人 (biérén) = orang lain
+13. 谁 (shéi) = siapa
+14. 什么 (shénme) = apa
+15. 哪 (nǎ) = yang mana
+16. 哪里 (nǎlǐ) = di mana
+17. 为什么 (wèishénme) = kenapa
+18. 怎么 (zěnme) = bagaimana
+19. 几 (jǐ) = berapa
+20. 多少 (duōshao) = berapa banyak
+
+========================
+KATA DASAR PENTING
+========================
+
+21. 是 (shì) = adalah
+22. 不 (bù) = tidak
+23. 有 (yǒu) = punya/ada
+24. 没有 (méiyǒu) = tidak ada
+25. 在 (zài) = berada di
+26. 去 (qù) = pergi
+27. 来 (lái) = datang
+28. 回 (huí) = kembali
+29. 看 (kàn) = melihat
+30. 听 (tīng) = mendengar
+31. 说 (shuō) = berbicara
+32. 知道 (zhīdào) = tahu
+33. 认识 (rènshi) = mengenal
+34. 会 (huì) = bisa
+35. 能 (néng) = mampu
+36. 可以 (kěyǐ) = boleh/bisa
+37. 想 (xiǎng) = ingin
+38. 要 (yào) = mau/perlu
+39. 给 (gěi) = memberi
+40. 做 (zuò) = melakukan
+41. 用 (yòng) = menggunakan
+42. 找 (zhǎo) = mencari
+43. 开 (kāi) = membuka
+44. 关 (guān) = menutup
+45. 开始 (kāishǐ) = mulai
+46. 结束 (jiéshù) = selesai
+47. 帮助 (bāngzhù) = membantu
+48. 问 (wèn) = bertanya
+49. 回答 (huídá) = menjawab
+50. 告诉 (gàosu) = memberi tahu
+
+========================
+AKTIVITAS HARIAN
+========================
+
+51. 吃 (chī) = makan
+52. 喝 (hē) = minum
+53. 睡觉 (shuìjiào) = tidur
+54. 起床 (qǐchuáng) = bangun tidur
+55. 工作 (gōngzuò) = bekerja
+56. 学习 (xuéxí) = belajar
+57. 买 (mǎi) = membeli
+58. 卖 (mài) = menjual
+59. 坐 (zuò) = duduk/naik kendaraan
+60. 走 (zǒu) = berjalan
+61. 跑 (pǎo) = berlari
+62. 玩 (wán) = bermain
+63. 写 (xiě) = menulis
+64. 读 (dú) = membaca
+65. 打电话 (dǎ diànhuà) = menelepon
+66. 上网 (shàngwǎng) = internetan
+67. 看书 (kànshū) = membaca buku
+68. 唱歌 (chànggē) = bernyanyi
+69. 跳舞 (tiàowǔ) = menari
+70. 游泳 (yóuyǒng) = berenang
+71. 运动 (yùndòng) = olahraga
+72. 洗澡 (xǐzǎo) = mandi
+73. 刷牙 (shuāyá) = sikat gigi
+74. 洗脸 (xǐliǎn) = cuci muka
+75. 做饭 (zuòfàn) = memasak
+76. 开车 (kāichē) = menyetir
+77. 骑车 (qíchē) = naik sepeda
+78. 旅行 (lǚxíng) = bepergian
+79. 休息 (xiūxi) = istirahat
+80. 等待 (děngdài) = menunggu
+
+========================
+WAKTU
+========================
+
+81. 今天 (jīntiān) = hari ini
+82. 明天 (míngtiān) = besok
+83. 昨天 (zuótiān) = kemarin
+84. 现在 (xiànzài) = sekarang
+85. 早上 (zǎoshang) = pagi
+86. 中午 (zhōngwǔ) = siang
+87. 下午 (xiàwǔ) = sore
+88. 晚上 (wǎnshang) = malam
+89. 小时 (xiǎoshí) = jam
+90. 分钟 (fēnzhōng) = menit
+91. 秒 (miǎo) = detik
+92. 星期 (xīngqī) = minggu
+93. 月 (yuè) = bulan
+94. 年 (nián) = tahun
+95. 时间 (shíjiān) = waktu
+96. 以前 (yǐqián) = sebelumnya
+97. 以后 (yǐhòu) = sesudahnya
+98. 马上 (mǎshàng) = segera
+99. 已经 (yǐjīng) = sudah
+100. 还 (hái) = masih
+
+========================
+TEMPAT
+========================
+
+101. 家 (jiā) = rumah
+102. 学校 (xuéxiào) = sekolah
+103. 公司 (gōngsī) = perusahaan
+104. 医院 (yīyuàn) = rumah sakit
+105. 商店 (shāngdiàn) = toko
+106. 银行 (yínháng) = bank
+107. 市场 (shìchǎng) = pasar
+108. 饭店 (fàndiàn) = restoran
+109. 厕所 (cèsuǒ) = toilet
+110. 路 (lù) = jalan
+111. 房间 (fángjiān) = kamar
+112. 门 (mén) = pintu
+113. 窗户 (chuānghu) = jendela
+114. 桌子 (zhuōzi) = meja
+115. 椅子 (yǐzi) = kursi
+116. 床 (chuáng) = tempat tidur
+117. 山 (shān) = gunung
+118. 海 (hǎi) = laut
+119. 城市 (chéngshì) = kota
+120. 国家 (guójiā) = negara
+
+========================
+KELUARGA
+========================
+
+121. 爸爸 (bàba) = ayah
+122. 妈妈 (māma) = ibu
+123. 哥哥 (gēge) = kakak laki-laki
+124. 姐姐 (jiějie) = kakak perempuan
+125. 弟弟 (dìdi) = adik laki-laki
+126. 妹妹 (mèimei) = adik perempuan
+127. 儿子 (érzi) = anak laki-laki
+128. 女儿 (nǚ’ér) = anak perempuan
+129. 家人 (jiārén) = keluarga
+130. 朋友 (péngyou) = teman
+131. 老师 (lǎoshī) = guru
+132. 学生 (xuésheng) = murid
+133. 同学 (tóngxué) = teman sekolah
+134. 医生 (yīshēng) = dokter
+135. 工人 (gōngrén) = pekerja
+136. 老板 (lǎobǎn) = bos
+137. 客人 (kèrén) = tamu
+138. 男人 (nánrén) = pria
+139. 女人 (nǚrén) = wanita
+140. 孩子 (háizi) = anak
+
+========================
+ANGKA
+========================
+
+141. 一 (yī) = satu
+142. 二 (èr) = dua
+143. 三 (sān) = tiga
+144. 四 (sì) = empat
+145. 五 (wǔ) = lima
+146. 六 (liù) = enam
+147. 七 (qī) = tujuh
+148. 八 (bā) = delapan
+149. 九 (jiǔ) = sembilan
+150. 十 (shí) = sepuluh
+151. 百 (bǎi) = ratus
+152. 千 (qiān) = ribu
+153. 万 (wàn) = sepuluh ribu
+154. 第一 (dìyī) = pertama
+155. 第二 (dì’èr) = kedua
+156. 半 (bàn) = setengah
+157. 双 (shuāng) = sepasang
+158. 两 (liǎng) = dua
+159. 零 (líng) = nol
+160. 多 (duō) = banyak
+
+========================
+MAKANAN & MINUMAN
+========================
+
+161. 米饭 (mǐfàn) = nasi
+162. 面条 (miàntiáo) = mi
+163. 水 (shuǐ) = air
+164. 茶 (chá) = teh
+165. 咖啡 (kāfēi) = kopi
+166. 牛奶 (niúnǎi) = susu
+167. 肉 (ròu) = daging
+168. 鸡蛋 (jīdàn) = telur
+169. 菜 (cài) = sayur/hidangan
+170. 水果 (shuǐguǒ) = buah
+171. 苹果 (píngguǒ) = apel
+172. 香蕉 (xiāngjiāo) = pisang
+173. 橙子 (chéngzi) = jeruk
+174. 西瓜 (xīguā) = semangka
+175. 葡萄 (pútáo) = anggur
+176. 鱼 (yú) = ikan
+177. 鸡肉 (jīròu) = daging ayam
+178. 米 (mǐ) = beras
+179. 面包 (miànbāo) = roti
+180. 汤 (tāng) = sup
+
+========================
+WARNA
+========================
+
+181. 红色 (hóngsè) = merah
+182. 蓝色 (lánsè) = biru
+183. 白色 (báisè) = putih
+184. 黑色 (hēisè) = hitam
+185. 黄色 (huángsè) = kuning
+186. 绿色 (lǜsè) = hijau
+187. 灰色 (huīsè) = abu-abu
+188. 粉色 (fěnsè) = pink
+189. 紫色 (zǐsè) = ungu
+190. 棕色 (zōngsè) = coklat
+
+========================
+SIFAT & PERASAAN
+========================
+
+191. 好 (hǎo) = baik
+192. 坏 (huài) = buruk
+193. 大 (dà) = besar
+194. 小 (xiǎo) = kecil
+195. 高 (gāo) = tinggi
+196. 矮 (ǎi) = pendek
+197. 长 (cháng) = panjang
+198. 短 (duǎn) = pendek
+199. 快 (kuài) = cepat
+200. 慢 (màn) = lambat
+
+========================
+SIFAT & PERASAAN LANJUTAN
+========================
+
+201. 热 (rè) = panas
+202. 冷 (lěng) = dingin
+203. 开心 (kāixīn) = senang
+204. 难过 (nánguò) = sedih
+205. 累 (lèi) = lelah
+206. 忙 (máng) = sibuk
+207. 漂亮 (piàoliang) = cantik
+208. 帅 (shuài) = tampan
+209. 可爱 (kě’ài) = lucu
+210. 聪明 (cōngming) = pintar
+211. 笨 (bèn) = bodoh
+212. 新 (xīn) = baru
+213. 旧 (jiù) = lama
+214. 贵 (guì) = mahal
+215. 便宜 (piányi) = murah
+216. 干净 (gānjìng) = bersih
+217. 脏 (zāng) = kotor
+218. 安静 (ānjìng) = tenang
+219. 吵 (chǎo) = berisik
+220. 容易 (róngyì) = mudah
+
+========================
+KATA PENGHUBUNG
+========================
+
+221. 和 (hé) = dan
+222. 但是 (dànshì) = tetapi
+223. 因为 (yīnwèi) = karena
+224. 所以 (suǒyǐ) = jadi
+225. 如果 (rúguǒ) = jika
+226. 还是 (háishì) = atau
+227. 也 (yě) = juga
+228. 都 (dōu) = semua
+229. 很 (hěn) = sangat
+230. 真 (zhēn) = benar-benar
+231. 太 (tài) = terlalu
+232. 最 (zuì) = paling
+233. 比 (bǐ) = dibanding
+234. 跟 (gēn) = dengan
+235. 然后 (ránhòu) = lalu
+236. 以前 (yǐqián) = sebelumnya
+237. 以后 (yǐhòu) = setelahnya
+238. 虽然 (suīrán) = walaupun
+239. 可是 (kěshì) = tetapi
+240. 或者 (huòzhě) = atau
+
+========================
+TRANSPORTASI
+========================
+
+241. 车 (chē) = kendaraan
+242. 汽车 (qìchē) = mobil
+243. 火车 (huǒchē) = kereta
+244. 飞机 (fēijī) = pesawat
+245. 自行车 (zìxíngchē) = sepeda
+246. 摩托车 (mótuōchē) = motor
+247. 公共汽车 (gōnggòng qìchē) = bus
+248. 地铁 (dìtiě) = kereta bawah tanah
+249. 船 (chuán) = kapal
+250. 出租车 (chūzūchē) = taksi
+251. 司机 (sījī) = sopir
+252. 车站 (chēzhàn) = stasiun
+253. 飞机场 (fēijīchǎng) = bandara
+254. 地图 (dìtú) = peta
+255. 票 (piào) = tiket
+256. 上车 (shàngchē) = naik kendaraan
+257. 下车 (xiàchē) = turun kendaraan
+258. 到达 (dàodá) = tiba
+259. 离开 (líkāi) = meninggalkan
+260. 方向 (fāngxiàng) = arah
+
+========================
+TUBUH MANUSIA
+========================
+
+261. 身体 (shēntǐ) = tubuh
+262. 头 (tóu) = kepala
+263. 头发 (tóufa) = rambut
+264. 脸 (liǎn) = wajah
+265. 眼睛 (yǎnjing) = mata
+266. 耳朵 (ěrduo) = telinga
+267. 鼻子 (bízi) = hidung
+268. 嘴巴 (zuǐba) = mulut
+269. 牙齿 (yáchǐ) = gigi
+270. 手 (shǒu) = tangan
+271. 胳膊 (gēbo) = lengan
+272. 腿 (tuǐ) = kaki
+273. 脚 (jiǎo) = telapak kaki
+274. 心 (xīn) = hati/jantung
+275. 血 (xuè) = darah
+276. 病 (bìng) = sakit
+277. 疼 (téng) = nyeri
+278. 药 (yào) = obat
+279. 健康 (jiànkāng) = sehat
+280. 医药 (yīyào) = pengobatan
+
+========================
+ALAM & CUACA
+========================
+
+281. 天气 (tiānqì) = cuaca
+282. 太阳 (tàiyáng) = matahari
+283. 月亮 (yuèliang) = bulan
+284. 星星 (xīngxing) = bintang
+285. 风 (fēng) = angin
+286. 雨 (yǔ) = hujan
+287. 雪 (xuě) = salju
+288. 云 (yún) = awan
+289. 天空 (tiānkōng) = langit
+290. 河 (hé) = sungai
+291. 湖 (hú) = danau
+292. 森林 (sēnlín) = hutan
+293. 花 (huā) = bunga
+294. 草 (cǎo) = rumput
+295. 树 (shù) = pohon
+296. 动物 (dòngwù) = hewan
+297. 狗 (gǒu) = anjing
+298. 猫 (māo) = kucing
+299. 鸟 (niǎo) = burung
+300. 马 (mǎ) = kuda
+
+========================
+PAKAIAN
+========================
+
+301. 衣服 (yīfu) = pakaian
+302. 裤子 (kùzi) = celana
+303. 鞋 (xié) = sepatu
+304. 袜子 (wàzi) = kaus kaki
+305. 帽子 (màozi) = topi
+306. 外套 (wàitào) = jaket
+307. 衬衫 (chènshān) = kemeja
+308. 裙子 (qúnzi) = rok
+309. 手表 (shǒubiǎo) = jam tangan
+310. 眼镜 (yǎnjìng) = kacamata
+311. 包 (bāo) = tas
+312. 雨伞 (yǔsǎn) = payung
+313. 纽扣 (niǔkòu) = kancing
+314. 拉链 (lāliàn) = resleting
+315. 皮鞋 (píxié) = sepatu kulit
+316. T恤 (T-xù) = kaos
+317. 短裤 (duǎnkù) = celana pendek
+318. 长裤 (chángkù) = celana panjang
+319. 手套 (shǒutào) = sarung tangan
+320. 围巾 (wéijīn) = syal
+
+========================
+SEKOLAH & BELAJAR
+========================
+
+321. 书 (shū) = buku
+322. 本子 (běnzi) = buku tulis
+323. 笔 (bǐ) = pena
+324. 铅笔 (qiānbǐ) = pensil
+325. 橡皮 (xiàngpí) = penghapus
+326. 纸 (zhǐ) = kertas
+327. 电脑 (diànnǎo) = komputer
+328. 手机 (shǒujī) = ponsel
+329. 课 (kè) = pelajaran
+330. 考试 (kǎoshì) = ujian
+331. 作业 (zuòyè) = tugas
+332. 问题 (wèntí) = pertanyaan/masalah
+333. 答案 (dá’àn) = jawaban
+334. 语言 (yǔyán) = bahasa
+335. 汉语 (Hànyǔ) = bahasa Mandarin
+336. 英语 (Yīngyǔ) = bahasa Inggris
+337. 数学 (shùxué) = matematika
+338. 科学 (kēxué) = sains
+339. 历史 (lìshǐ) = sejarah
+340. 地理 (dìlǐ) = geografi
+
+========================
+TEKNOLOGI
+========================
+
+341. 网络 (wǎngluò) = jaringan/internet
+342. 网站 (wǎngzhàn) = website
+343. 软件 (ruǎnjiàn) = software
+344. 硬件 (yìngjiàn) = hardware
+345. 程序 (chéngxù) = program
+346. 数据 (shùjù) = data
+347. 文件 (wénjiàn) = file
+348. 密码 (mìmǎ) = password
+349. 登录 (dēnglù) = login
+350. 下载 (xiàzài) = download
+351. 上传 (shàngchuán) = upload
+352. 视频 (shìpín) = video
+353. 图片 (túpiàn) = gambar
+354. 声音 (shēngyīn) = suara
+355. 游戏 (yóuxì) = game
+356. 键盘 (jiànpán) = keyboard
+357. 鼠标 (shǔbiāo) = mouse
+358. 屏幕 (píngmù) = layar
+359. 电池 (diànchí) = baterai
+360. 机器人 (jīqìrén) = robot
+
+========================
+PEKERJAAN & BISNIS
+========================
+
+361. 钱 (qián) = uang
+362. 工资 (gōngzī) = gaji
+363. 工作时间 (gōngzuò shíjiān) = jam kerja
+364. 会议 (huìyì) = rapat
+365. 合同 (hétong) = kontrak
+366. 项目 (xiàngmù) = proyek
+367. 客户 (kèhù) = pelanggan
+368. 经理 (jīnglǐ) = manajer
+369. 办公室 (bàngōngshì) = kantor
+370. 名片 (míngpiàn) = kartu nama
+371. 商业 (shāngyè) = bisnis
+372. 公司员工 (gōngsī yuángōng) = karyawan
+373. 面试 (miànshì) = wawancara kerja
+374. 成功 (chénggōng) = sukses
+375. 失败 (shībài) = gagal
+376. 经验 (jīngyàn) = pengalaman
+377. 技术 (jìshù) = teknologi/keahlian
+378. 工程师 (gōngchéngshī) = insinyur
+379. 程序员 (chéngxùyuán) = programmer
+380. 工厂 (gōngchǎng) = pabrik
+
+========================
+KATA UMUM SEHARI-HARI
+========================
+
+381. 谢谢 (xièxie) = terima kasih
+382. 对不起 (duìbuqǐ) = maaf
+383. 没关系 (méi guānxi) = tidak apa-apa
+384. 请 (qǐng) = silakan
+385. 再见 (zàijiàn) = sampai jumpa
+386. 欢迎 (huānyíng) = selamat datang
+387. 喜欢 (xǐhuan) = suka
+388. 爱 (ài) = cinta
+389. 希望 (xīwàng) = berharap
+390. 觉得 (juéde) = merasa
+391. 担心 (dānxīn) = khawatir
+392. 害怕 (hàipà) = takut
+393. 生气 (shēngqì) = marah
+394. 高兴 (gāoxìng) = gembira
+395. 激动 (jīdòng) = bersemangat
+396. 重要 (zhòngyào) = penting
+397. 特别 (tèbié) = khusus
+398. 一起 (yìqǐ) = bersama
+399. 附近 (fùjìn) = dekat
+400. 远 (yuǎn) = jauh
+
+========================
+KATA KERJA TAMBAHAN
+========================
+
+401. 拿 (ná) = mengambil
+402. 放 (fàng) = meletakkan
+403. 送 (sòng) = mengirim/memberi
+404. 借 (jiè) = meminjam
+405. 还 (huán) = mengembalikan
+406. 穿 (chuān) = memakai
+407. 脱 (tuō) = melepas
+408. 进 (jìn) = masuk
+409. 出 (chū) = keluar
+410. 站 (zhàn) = berdiri
+411. 笑 (xiào) = tertawa
+412. 哭 (kū) = menangis
+413. 记得 (jìde) = ingat
+414. 忘记 (wàngjì) = lupa
+415. 选择 (xuǎnzé) = memilih
+416. 改变 (gǎibiàn) = mengubah
+417. 准备 (zhǔnbèi) = mempersiapkan
+418. 完成 (wánchéng) = menyelesaikan
+419. 发现 (fāxiàn) = menemukan
+420. 决定 (juédìng) = memutuskan
+
+========================
+KATA BENDA TAMBAHAN
+========================
+
+421. 东西 (dōngxi) = barang
+422. 礼物 (lǐwù) = hadiah
+423. 钥匙 (yàoshi) = kunci
+424. 照片 (zhàopiàn) = foto
+425. 音乐 (yīnyuè) = musik
+426. 电影 (diànyǐng) = film
+427. 新闻 (xīnwén) = berita
+428. 故事 (gùshi) = cerita
+429. 名字 (míngzi) = nama
+430. 地址 (dìzhǐ) = alamat
+431. 电话号码 (diànhuà hàomǎ) = nomor telepon
+432. 生日 (shēngrì) = ulang tahun
+433. 节日 (jiérì) = festival/hari raya
+434. 文化 (wénhuà) = budaya
+435. 世界 (shìjiè) = dunia
+436. 地球 (dìqiú) = bumi
+437. 梦想 (mèngxiǎng) = mimpi
+438. 机会 (jīhuì) = kesempatan
+439. 计划 (jìhuà) = rencana
+440. 目标 (mùbiāo) = tujuan
+
+========================
+KATA SANGAT SERING DIPAKAI
+========================
+
+441. 对 (duì) = benar
+442. 错 (cuò) = salah
+443. 行 (xíng) = bisa/oke
+444. 不行 (bùxíng) = tidak bisa
+445. 好吧 (hǎoba) = baiklah
+446. 当然 (dāngrán) = tentu saja
+447. 一定 (yídìng) = pasti
+448. 可能 (kěnéng) = mungkin
+449. 应该 (yīnggāi) = seharusnya
+450. 必须 (bìxū) = harus
+451. 从 (cóng) = dari
+452. 到 (dào) = sampai
+453. 为了 (wèile) = untuk
+454. 关于 (guānyú) = tentang
+455. 一直 (yìzhí) = terus
+456. 经常 (jīngcháng) = sering
+457. 有时候 (yǒushíhou) = kadang-kadang
+458. 从来 (cónglái) = tidak pernah/pernah
+459. 一般 (yìbān) = biasanya
+460. 同时 (tóngshí) = pada saat yang sama
+
+========================
+KATA TAMBAHAN PENTING
+========================
+
+461. 光 (guāng) = cahaya
+462. 电 (diàn) = listrik
+463. 火 (huǒ) = api
+464. 木 (mù) = kayu
+465. 石头 (shítou) = batu
+466. 金属 (jīnshǔ) = logam
+467. 声 (shēng) = suara
+468. 力量 (lìliàng) = kekuatan
+469. 速度 (sùdù) = kecepatan
+470. 空气 (kōngqì) = udara
+471. 温度 (wēndù) = suhu
+472. 压力 (yālì) = tekanan
+473. 重量 (zhòngliàng) = berat
+474. 长度 (chángdù) = panjang
+475. 高度 (gāodù) = tinggi
+476. 宽度 (kuāndù) = lebar
+477. 深度 (shēndù) = kedalaman
+478. 颜色 (yánsè) = warna
+479. 形状 (xíngzhuàng) = bentuk
+480. 材料 (cáiliào) = bahan
+
+========================
+PENUTUP 481-500
+========================
+
+481. 未来 (wèilái) = masa depan
+482. 过去 (guòqù) = masa lalu
+483. 现在时 (xiànzàishí) = waktu sekarang
+484. 生活 (shēnghuó) = kehidupan
+485. 社会 (shèhuì) = masyarakat
+486. 经济 (jīngjì) = ekonomi
+487. 政府 (zhèngfǔ) = pemerintah
+488. 法律 (fǎlǜ) = hukum
+489. 安全 (ānquán) = keamanan
+490. 危险 (wēixiǎn) = bahaya
+491. 战争 (zhànzhēng) = perang
+492. 和平 (hépíng) = damai
+493. 自由 (zìyóu) = kebebasan
+494. 权利 (quánlì) = hak
+495. 责任 (zérèn) = tanggung jawab
+496. 爱情 (àiqíng) = cinta romantis
+497. 幸福 (xìngfú) = kebahagiaan
+498. 成长 (chéngzhǎng) = pertumbuhan
+499. 胜利 (shènglì) = kemenangan
+500. 努力 (nǔlì) = berusaha
